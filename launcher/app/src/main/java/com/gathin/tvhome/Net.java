@@ -9,7 +9,7 @@ import java.nio.charset.StandardCharsets;
 
 /** A plain HTTPS GET for the Extras feeds: short timeouts, capped size. Call off the UI thread. */
 final class Net {
-    private static final int MAX_BYTES = 1 << 20;
+    private static final int MAX_BYTES = 2 << 20;
 
     private Net() { }
 
